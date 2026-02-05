@@ -1,0 +1,3 @@
+modulus(%) => used to return the remainder after division
+floor operator (//) => returns the division value ignoring the remainder
+exponentiation (**)
